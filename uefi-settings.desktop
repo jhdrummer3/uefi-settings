@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=UEFI Settings
+GenericName=BIOS Settings
+Comment=Find this computer's BIOS and change the settings it allows
+Exec=uefi-settings
+Icon=preferences-system
+Terminal=false
+Categories=System;Settings;GTK;
+Keywords=bios;uefi;firmware;boot;
